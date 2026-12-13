@@ -1,6 +1,7 @@
 # Prototype-SkyMarket
 
 ### jalankan di terminal vscode dan pastikan directory file sudah benar
+### Pastikan download yang versi terbaru (V2)
 
 npm install --include=dev
 
