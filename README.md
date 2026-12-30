@@ -6,3 +6,7 @@
 npm install --include=dev
 
 npm run dev -- --host 0.0.0.0
+
+atau
+
+Download [here](https://github.com/Niwalk/Prototype-SkyMarket/releases/download/Prototype/SkyMarket.exe)
