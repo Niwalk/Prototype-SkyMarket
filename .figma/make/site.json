@@ -1,0 +1,15 @@
+{
+  "title": "SkyMarket",
+  "description": "Aplikasi belanja untuk penghuni Bintaro yang mengelola pesanan dari katalog hingga pembayaran simulasi, pelacakan drone, dan pengambilan paket melalui QR locker.",
+  "language": "id",
+  "icons": {
+    "icon": "/icons/skymarket-192.png"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

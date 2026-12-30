@@ -1,0 +1,55 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-electron/
+release/
+build/
+.vite/
+coverage/
+
+# Electron build artifacts
+out/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.asar
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# Cache
+.cache/
+.eslintcache/
+*.tsbuildinfo
