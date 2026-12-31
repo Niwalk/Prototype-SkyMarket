@@ -53,3 +53,19 @@ desktop.ini
 .cache/
 .eslintcache/
 *.tsbuildinfo
+
+# Existing exclusions
+node_modules/
+dist/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Android signing credentials
+*.jks
+*.keystore
+keystore.properties
+local.properties
